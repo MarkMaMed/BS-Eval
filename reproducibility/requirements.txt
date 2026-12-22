@@ -1,0 +1,7 @@
+# Verified on Python 3.12.3
+numpy>=1.26.0
+scipy>=1.13.0
+torch>=2.3.0
+pandas>=2.2.0
+anndata>=0.10.0
+statsmodels>=0.14.0

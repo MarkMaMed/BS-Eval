@@ -1,0 +1,374 @@
+{
+  "ablation_id": "abl2_k_mc_curve",
+  "best_candidate": "e1_bs_eval_flagship",
+  "elapsed_sec": 68.17,
+  "unit_tests": {
+    "test1_cosine_scale_invariance_max_diff": 0.0,
+    "test2_constant_predictor_macro_err": 0.0,
+    "test3_double_swap_involution_err": 0.0,
+    "test4_equal_budget_null_gap_pp": 1.820833333333333,
+    "test5_exact_finite_pool_mu_err": 0.0,
+    "test5_exact_finite_pool_var_err": 4.973799150320701e-14,
+    "test6_thm5c_Iplus_factor2_err": 0.0,
+    "test7_unbiased_tr_sigma2_ustat_err": 3.1086244689504383e-15,
+    "all_passed": true
+  },
+  "track_a_gem": {
+    "k562": {
+      "screen": "k562",
+      "M": 220,
+      "elapsed_sec": 17.46,
+      "raw_mse16": 0.04325110227396457,
+      "raw_mse48": 0.05444237837182104,
+      "curve": {
+        "K1": {
+          "plugin_mse16": 0.02128306047906348,
+          "plugin_mse48": 0.02689701165024865,
+          "plugin_alg_var": null,
+          "plugin_per_pert_alg_var": null,
+          "deb_mse16": 0.0209804164326276,
+          "deb_mse48": 0.02245156260168457,
+          "deb_alg_var": null,
+          "deb_per_pert_alg_var": null
+        },
+        "K2": {
+          "plugin_mse16": 0.018297688631272166,
+          "plugin_mse48": 0.02376928571383441,
+          "plugin_alg_var": 1.4305535380186936e-05,
+          "plugin_per_pert_alg_var": 0.002927996105421513,
+          "deb_mse16": 0.018281661509909463,
+          "deb_mse48": 0.019408375049677355,
+          "deb_alg_var": 1.2543916966970853e-05,
+          "deb_per_pert_alg_var": 0.002548040927192738
+        },
+        "K5": {
+          "plugin_mse16": 0.016577738246500363,
+          "plugin_mse48": 0.021965126968692364,
+          "plugin_alg_var": 4.153229296783433e-06,
+          "plugin_per_pert_alg_var": 0.0011133818955173804,
+          "deb_mse16": 0.01677515681406968,
+          "deb_mse48": 0.01786604722397554,
+          "deb_alg_var": 4.55666199861772e-06,
+          "deb_per_pert_alg_var": 0.0010005902523072723
+        },
+        "K10": {
+          "plugin_mse16": 0.01626564481368385,
+          "plugin_mse48": 0.02171459563420531,
+          "plugin_alg_var": 2.0381173007833616e-06,
+          "plugin_per_pert_alg_var": 0.0005652097379625996,
+          "deb_mse16": 0.01650634492798126,
+          "deb_mse48": 0.017575624892194597,
+          "deb_alg_var": 1.8890095677485492e-06,
+          "deb_per_pert_alg_var": 0.00048469993542031234
+        },
+        "K20": {
+          "plugin_mse16": 0.01591603688308198,
+          "plugin_mse48": 0.021329193195481422,
+          "plugin_alg_var": 9.059855272373045e-07,
+          "plugin_per_pert_alg_var": 0.00028607160283440023,
+          "deb_mse16": 0.016140084567869646,
+          "deb_mse48": 0.017175856835699204,
+          "deb_alg_var": 8.629289930686765e-07,
+          "deb_per_pert_alg_var": 0.00024376494830811326
+        },
+        "K40": {
+          "plugin_mse16": 0.0158071759706803,
+          "plugin_mse48": 0.02122061515179947,
+          "plugin_alg_var": 4.180117045879434e-07,
+          "plugin_per_pert_alg_var": 0.00014293172029731423,
+          "deb_mse16": 0.016094422289711825,
+          "deb_mse48": 0.01708078800057243,
+          "deb_alg_var": 4.1854885467700297e-07,
+          "deb_per_pert_alg_var": 0.00012149996728677845
+        },
+        "K80": {
+          "plugin_mse16": 0.01573531269336523,
+          "plugin_mse48": 0.02116118889981158,
+          "plugin_alg_var": 2.0428043797097356e-07,
+          "plugin_per_pert_alg_var": 7.073820302013941e-05,
+          "deb_mse16": 0.016038019847749826,
+          "deb_mse48": 0.016987710305421764,
+          "deb_alg_var": 2.1097735803730052e-07,
+          "deb_per_pert_alg_var": 5.979304434833323e-05
+        }
+      }
+    },
+    "rpe1": {
+      "screen": "rpe1",
+      "M": 220,
+      "elapsed_sec": 16.2,
+      "raw_mse16": 0.06402402857203632,
+      "raw_mse48": 0.08651388470303838,
+      "curve": {
+        "K1": {
+          "plugin_mse16": 0.0445171742023559,
+          "plugin_mse48": 0.059639947356216805,
+          "plugin_alg_var": null,
+          "plugin_per_pert_alg_var": null,
+          "deb_mse16": 0.04416306788828211,
+          "deb_mse48": 0.056715816449349934,
+          "deb_alg_var": null,
+          "deb_per_pert_alg_var": null
+        },
+        "K2": {
+          "plugin_mse16": 0.037959484968742484,
+          "plugin_mse48": 0.05309986396775663,
+          "plugin_alg_var": 8.818344886855172e-06,
+          "plugin_per_pert_alg_var": 0.0062859248644574215,
+          "deb_mse16": 0.03765138878621708,
+          "deb_mse48": 0.05017027565957946,
+          "deb_alg_var": 1.3365736554890084e-05,
+          "deb_per_pert_alg_var": 0.0064480341666492925
+        },
+        "K5": {
+          "plugin_mse16": 0.03443695397291443,
+          "plugin_mse48": 0.04948369540150361,
+          "plugin_alg_var": 1.049061499290949e-05,
+          "plugin_per_pert_alg_var": 0.0025236255720399088,
+          "deb_mse16": 0.034267720089913106,
+          "deb_mse48": 0.04661128555840509,
+          "deb_alg_var": 1.1227746281227253e-05,
+          "deb_per_pert_alg_var": 0.0025503597935949214
+        },
+        "K10": {
+          "plugin_mse16": 0.03295636842139625,
+          "plugin_mse48": 0.04798659011456909,
+          "plugin_alg_var": 4.830640026130311e-06,
+          "plugin_per_pert_alg_var": 0.0012925999007189974,
+          "deb_mse16": 0.03285331596231701,
+          "deb_mse48": 0.04524482227668566,
+          "deb_alg_var": 5.183912852567878e-06,
+          "deb_per_pert_alg_var": 0.0012924626960864737
+        },
+        "K20": {
+          "plugin_mse16": 0.032253724380225585,
+          "plugin_mse48": 0.047111079377625625,
+          "plugin_alg_var": 2.210915879899846e-06,
+          "plugin_per_pert_alg_var": 0.0006452068370476585,
+          "deb_mse16": 0.032304442414175315,
+          "deb_mse48": 0.044510331626769976,
+          "deb_alg_var": 2.3487211410114066e-06,
+          "deb_per_pert_alg_var": 0.0006443974930854073
+        },
+        "K40": {
+          "plugin_mse16": 0.031756657600483046,
+          "plugin_mse48": 0.046480317901919026,
+          "plugin_alg_var": 1.0913366052946774e-06,
+          "plugin_per_pert_alg_var": 0.00032280584217392246,
+          "deb_mse16": 0.031795750733866465,
+          "deb_mse48": 0.043902686103702945,
+          "deb_alg_var": 1.132694295276323e-06,
+          "deb_per_pert_alg_var": 0.00032264353739028473
+        },
+        "K80": {
+          "plugin_mse16": 0.031463996060153765,
+          "plugin_mse48": 0.04618038815608862,
+          "plugin_alg_var": 5.259439126705688e-07,
+          "plugin_per_pert_alg_var": 0.00016199862614778177,
+          "deb_mse16": 0.03145763454541083,
+          "deb_mse48": 0.04354788743185751,
+          "deb_alg_var": 5.478057553087916e-07,
+          "deb_per_pert_alg_var": 0.00016159421815468722
+        }
+      }
+    }
+  },
+  "track_c_state_10model": {
+    "k562": {
+      "cell_line": "k562",
+      "M": 170,
+      "n_models": 10,
+      "elapsed_sec": 18.79,
+      "raw_baseline": {
+        "revs": 2.066666666666667,
+        "tau": 0.9060606060606059,
+        "state_mse48": 0.09152433971733015,
+        "all10_mse48": 0.0881464687552133
+      },
+      "curve": {
+        "K1": {
+          "plugin_revs": 2.533333333333333,
+          "plugin_tau": 0.8848484848484848,
+          "plugin_state_mse48": 0.05422736749894102,
+          "plugin_all10_mse48": 0.05164894676753093,
+          "plugin_state_alg_var": null,
+          "deb_revs": 0.6,
+          "deb_tau": 0.9727272727272728,
+          "deb_state_mse48": 0.03821949717529251,
+          "deb_all10_mse48": 0.04196773743985181,
+          "deb_state_alg_var": null
+        },
+        "K2": {
+          "plugin_revs": 2.2666666666666666,
+          "plugin_tau": 0.8969696969696969,
+          "plugin_state_mse48": 0.047491217627767465,
+          "plugin_all10_mse48": 0.04536467011439568,
+          "plugin_state_alg_var": 1.8457671306082015e-05,
+          "deb_revs": 0.5333333333333333,
+          "deb_tau": 0.9757575757575759,
+          "deb_state_mse48": 0.03276421776301291,
+          "deb_all10_mse48": 0.036007462871006736,
+          "deb_state_alg_var": 7.803367260191805e-06
+        },
+        "K5": {
+          "plugin_revs": 2.1333333333333333,
+          "plugin_tau": 0.9030303030303027,
+          "plugin_state_mse48": 0.04320753475018381,
+          "plugin_all10_mse48": 0.041270342733921404,
+          "plugin_state_alg_var": 4.1163947562890256e-06,
+          "deb_revs": 0.5333333333333333,
+          "deb_tau": 0.9757575757575759,
+          "deb_state_mse48": 0.02894897814172761,
+          "deb_all10_mse48": 0.03236868446002398,
+          "deb_state_alg_var": 4.055011336346527e-06
+        },
+        "K10": {
+          "plugin_revs": 2.1333333333333333,
+          "plugin_tau": 0.9030303030303026,
+          "plugin_state_mse48": 0.04189126788140416,
+          "plugin_all10_mse48": 0.04006058430150534,
+          "plugin_state_alg_var": 1.985813223723362e-06,
+          "deb_revs": 0.4666666666666667,
+          "deb_tau": 0.9787878787878789,
+          "deb_state_mse48": 0.027286022417790337,
+          "deb_all10_mse48": 0.030812460196991503,
+          "deb_state_alg_var": 1.9005053466327285e-06
+        },
+        "K20": {
+          "plugin_revs": 2.1333333333333333,
+          "plugin_tau": 0.9030303030303026,
+          "plugin_state_mse48": 0.041234919034663337,
+          "plugin_all10_mse48": 0.03944953255879572,
+          "plugin_state_alg_var": 1.0942957558978494e-06,
+          "deb_revs": 0.4,
+          "deb_tau": 0.9818181818181819,
+          "deb_state_mse48": 0.026554551970292682,
+          "deb_all10_mse48": 0.030008255694210728,
+          "deb_state_alg_var": 1.1036724877596758e-06
+        },
+        "K40": {
+          "plugin_revs": 2.2,
+          "plugin_tau": 0.8999999999999997,
+          "plugin_state_mse48": 0.04090940849169751,
+          "plugin_all10_mse48": 0.03914737918273993,
+          "plugin_state_alg_var": 5.596668791487714e-07,
+          "deb_revs": 0.4,
+          "deb_tau": 0.9818181818181819,
+          "deb_state_mse48": 0.026241685297241333,
+          "deb_all10_mse48": 0.029725994500247488,
+          "deb_state_alg_var": 5.605882853907758e-07
+        },
+        "K80": {
+          "plugin_revs": 2.1333333333333333,
+          "plugin_tau": 0.9030303030303026,
+          "plugin_state_mse48": 0.0409487798711358,
+          "plugin_all10_mse48": 0.03915197808066977,
+          "plugin_state_alg_var": 2.89618397937847e-07,
+          "deb_revs": 0.4,
+          "deb_tau": 0.9818181818181819,
+          "deb_state_mse48": 0.026068924804306018,
+          "deb_all10_mse48": 0.029569440503718906,
+          "deb_state_alg_var": 2.816898497538202e-07
+        }
+      }
+    },
+    "jurkat": {
+      "cell_line": "jurkat",
+      "M": 146,
+      "n_models": 10,
+      "elapsed_sec": 15.63,
+      "raw_baseline": {
+        "revs": 3.533333333333333,
+        "tau": 0.8393939393939395,
+        "state_mse48": 0.10716596354633262,
+        "all10_mse48": 0.10270496202064297
+      },
+      "curve": {
+        "K1": {
+          "plugin_revs": 5.0,
+          "plugin_tau": 0.7724453840732911,
+          "plugin_state_mse48": 0.05696736327159991,
+          "plugin_all10_mse48": 0.05538100000542949,
+          "plugin_state_alg_var": null,
+          "deb_revs": 1.7333333333333334,
+          "deb_tau": 0.9212121212121211,
+          "deb_state_mse48": 0.048578697897154396,
+          "deb_all10_mse48": 0.05262383442194821,
+          "deb_state_alg_var": null
+        },
+        "K2": {
+          "plugin_revs": 4.8,
+          "plugin_tau": 0.7818181818181819,
+          "plugin_state_mse48": 0.05175941882625054,
+          "plugin_all10_mse48": 0.05053265193100189,
+          "plugin_state_alg_var": 1.5323687118851863e-05,
+          "deb_revs": 1.0,
+          "deb_tau": 0.9545454545454546,
+          "deb_state_mse48": 0.04242413087268363,
+          "deb_all10_mse48": 0.045981439252032,
+          "deb_state_alg_var": 1.1750629431597412e-05
+        },
+        "K5": {
+          "plugin_revs": 4.933333333333334,
+          "plugin_tau": 0.7757575757575756,
+          "plugin_state_mse48": 0.04779815201515916,
+          "plugin_all10_mse48": 0.04701156296863377,
+          "plugin_state_alg_var": 6.279665248228242e-06,
+          "deb_revs": 0.8,
+          "deb_tau": 0.9636363636363635,
+          "deb_state_mse48": 0.03839996351375564,
+          "deb_all10_mse48": 0.04178426413434756,
+          "deb_state_alg_var": 5.601468553485062e-06
+        },
+        "K10": {
+          "plugin_revs": 4.933333333333334,
+          "plugin_tau": 0.7757575757575756,
+          "plugin_state_mse48": 0.0454627313645964,
+          "plugin_all10_mse48": 0.04529676894759989,
+          "plugin_state_alg_var": 3.2385039228307526e-06,
+          "deb_revs": 0.9333333333333333,
+          "deb_tau": 0.9575757575757575,
+          "deb_state_mse48": 0.03601935508391293,
+          "deb_all10_mse48": 0.03947521643618436,
+          "deb_state_alg_var": 3.1750093423359924e-06
+        },
+        "K20": {
+          "plugin_revs": 4.933333333333334,
+          "plugin_tau": 0.7757575757575756,
+          "plugin_state_mse48": 0.044963099593330405,
+          "plugin_all10_mse48": 0.04493589764848327,
+          "plugin_state_alg_var": 1.6736670232404118e-06,
+          "deb_revs": 1.0666666666666667,
+          "deb_tau": 0.9515151515151515,
+          "deb_state_mse48": 0.03562179895644998,
+          "deb_all10_mse48": 0.03908028969643662,
+          "deb_state_alg_var": 1.5279866899177641e-06
+        },
+        "K40": {
+          "plugin_revs": 5.066666666666666,
+          "plugin_tau": 0.7696969696969697,
+          "plugin_state_mse48": 0.044400056656839264,
+          "plugin_all10_mse48": 0.044516672519668364,
+          "plugin_state_alg_var": 8.080327566446536e-07,
+          "deb_revs": 1.2,
+          "deb_tau": 0.9454545454545454,
+          "deb_state_mse48": 0.0351506209176942,
+          "deb_all10_mse48": 0.03856912921532856,
+          "deb_state_alg_var": 8.538211258887544e-07
+        },
+        "K80": {
+          "plugin_revs": 5.133333333333334,
+          "plugin_tau": 0.7666666666666667,
+          "plugin_state_mse48": 0.04419528258514815,
+          "plugin_all10_mse48": 0.044267066722794124,
+          "plugin_state_alg_var": 4.1146587737770045e-07,
+          "deb_revs": 1.2,
+          "deb_tau": 0.9454545454545454,
+          "deb_state_mse48": 0.03501273563014785,
+          "deb_all10_mse48": 0.03844518309090613,
+          "deb_state_alg_var": 4.37619875621259e-07
+        }
+      }
+    }
+  }
+}
